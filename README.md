@@ -1,16 +1,14 @@
 # d3
 
 [![Go Test](https://github.com/Malcolmston/d3/actions/workflows/go-test.yml/badge.svg)](https://github.com/Malcolmston/d3/actions/workflows/go-test.yml)
-[![Go Lint](https://github.com/Malcolmston/d3/actions/workflows/go-lint.yml/badge.svg)](https://github.com/Malcolmston/d3/actions/workflows/go-lint.yml)
-[![Go Vuln](https://github.com/Malcolmston/d3/actions/workflows/go-vuln.yml/badge.svg)](https://github.com/Malcolmston/d3/actions/workflows/go-vuln.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3.svg)](https://pkg.go.dev/github.com/malcolmston/d3)
+[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/scale.svg)](https://pkg.go.dev/github.com/malcolmston/d3/scale)
 [![Go Report Card](https://goreportcard.com/badge/github.com/malcolmston/d3)](https://goreportcard.com/report/github.com/malcolmston/d3)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/Malcolmston/d3)](go.mod)
 [![Release](https://img.shields.io/github/v/release/Malcolmston/d3?sort=semver)](https://github.com/Malcolmston/d3/releases)
 [![Last Commit](https://img.shields.io/github/last-commit/Malcolmston/d3)](https://github.com/Malcolmston/d3/commits)
 [![Code Size](https://img.shields.io/github/languages/code-size/Malcolmston/d3)](https://github.com/Malcolmston/d3)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Docs](https://img.shields.io/badge/docs-pages-2f9bff)](https://malcolmston.github.io/d3/)
+[![Docs](https://img.shields.io/badge/docs-Vercel-2f9bff)](https://go-malcolms-projects-18e573c3.vercel.app/lib/d3)
 
 **The computational half of d3 — for Go.**
 
@@ -42,10 +40,12 @@ Standard library only.
 ## Install
 
 ```sh
-go get github.com/malcolmston/d3
+go get github.com/malcolmston/d3/scale@v0.1.0
 ```
 
-Requires **Go 1.24+** (the packages use generics throughout).
+Requires **Go 1.24+** (the packages use generics throughout). Import the
+subpackage you need, such as `d3/scale`, `d3/array`, or `d3/shape` — there is
+no root Go package at `github.com/malcolmston/d3`. See the [API reference](https://go-malcolms-projects-18e573c3.vercel.app/lib/d3).
 
 ## A line chart
 
