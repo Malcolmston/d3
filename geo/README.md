@@ -1,6 +1,6 @@
 # geo — Go port of d3-geo: spherical geometry, GeoJSON streaming, map projections, clipping
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/geo.svg)](https://pkg.go.dev/github.com/malcolmston/d3/geo)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/geo.svg)](https://pkg.go.dev/goported.com/d3/geo)
 
 Package geo is a Go port of d3-geo: spherical geometry, GeoJSON streaming, map
 projections, clipping, and SVG path generation for geographic data.
@@ -14,12 +14,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/geo"
+import "goported.com/d3/geo"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -322,7 +322,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 `AzimuthalEqualAreaRaw`, `AzimuthalEquidistantRaw`, `EqualEarthRaw`, `EquirectangularRaw`, `GnomonicRaw`, `MercatorRaw`, `NaturalEarth1Raw`, `OrthographicRaw`, `StereographicRaw`, `TransverseMercatorRaw`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/geo).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/geo).
 
 ## Deviations from upstream
 
@@ -331,6 +331,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

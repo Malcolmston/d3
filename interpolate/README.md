@@ -1,6 +1,6 @@
 # interpolate — Go port of d3-interpolate — functions that blend between two values as a parameter t
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/interpolate.svg)](https://pkg.go.dev/github.com/malcolmston/d3/interpolate)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/interpolate.svg)](https://pkg.go.dev/goported.com/d3/interpolate)
 
 Package interpolate is a Go port of d3-interpolate — functions that blend
 between two values as a parameter t sweeps from 0 to 1.
@@ -15,12 +15,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/interpolate"
+import "goported.com/d3/interpolate"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -76,7 +76,7 @@ white := color.MustParse("white")
 | `ZoomView` | ZoomView is a viewport for `Zoom`: the x and y coordinates of its center and its width, all in the same units. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/interpolate).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/interpolate).
 
 ## Deviations from upstream
 
@@ -85,6 +85,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

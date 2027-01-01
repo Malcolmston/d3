@@ -12,10 +12,10 @@
 //
 // This package is the computational half of d3: it has no DOM, emits no SVG and
 // imports nothing outside the standard library except its sibling packages
-// [github.com/malcolmston/d3/array] (tick generation),
-// [github.com/malcolmston/d3/color] and
-// [github.com/malcolmston/d3/interpolate]. Pair it with a renderer such as
-// github.com/malcolmston/react to actually draw something.
+// [goported.com/d3/array] (tick generation),
+// [goported.com/d3/color] and
+// [goported.com/d3/interpolate]. Pair it with a renderer such as
+// goported.com/react to actually draw something.
 //
 // # Getter/setter convention
 //
@@ -85,10 +85,10 @@
 // generation delegates to array.Ticks, array.TickIncrement and array.TickStep,
 // and [Continuous.Nice] is defined in terms of array.TickIncrement, so that the
 // nicened endpoints are guaranteed to be ticks. Number formatting goes through
-// github.com/malcolmston/d3/format, so [Continuous.TickFormatSpecifier] accepts
+// goported.com/d3/format, so [Continuous.TickFormatSpecifier] accepts
 // the same specifier strings as d3 ("$,.2f", ".1%", "s"). Calendar arithmetic —
 // the interval ladder, boundary snapping and the strftime-style label formats —
-// comes from github.com/malcolmston/d3/timefmt, so [Time] is a thin adapter
+// comes from goported.com/d3/timefmt, so [Time] is a thin adapter
 // rather than a second implementation of d3-time.
 //
 // The one visible gap against upstream is d3's `scheme*`/`interpolate*` color

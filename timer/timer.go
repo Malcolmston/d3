@@ -28,7 +28,7 @@
 //   - **Deterministic stepping.** A [Clock] can be advanced by hand.
 //
 // That last one is the reason this package earns its place. A server-rendered
-// animation, an offline frame dump, a [github.com/malcolmston/d3/ease] curve
+// animation, an offline frame dump, a [goported.com/d3/ease] curve
 // sampled at fixed intervals, or a force simulation run to convergence all
 // want the *same* frames every time, as fast as the CPU will produce them —
 // not whatever the wall clock happened to deliver. Under a manual clock this

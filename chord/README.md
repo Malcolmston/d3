@@ -1,6 +1,6 @@
 # chord — Go port of d3-chord: the layout that turns a square matrix of flows into the angles
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/chord.svg)](https://pkg.go.dev/github.com/malcolmston/d3/chord)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/chord.svg)](https://pkg.go.dev/goported.com/d3/chord)
 
 Package chord is a Go port of d3-chord: the layout that turns a square matrix
 of flows into the angles of a chord diagram, and the ribbon generator that
@@ -19,12 +19,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/chord"
+import "goported.com/d3/chord"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -89,7 +89,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/chord).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/chord).
 
 ## Deviations from upstream
 
@@ -98,6 +98,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

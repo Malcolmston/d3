@@ -3,7 +3,7 @@ package shape
 import (
 	"math"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 // ArcDatum describes one wedge for [Arc]. It is what [Pie] produces, so the

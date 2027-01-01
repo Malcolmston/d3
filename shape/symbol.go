@@ -3,7 +3,7 @@ package shape
 import (
 	"math"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 // SymbolType draws one scatterplot marker, centered on the origin, with the

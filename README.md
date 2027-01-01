@@ -1,8 +1,8 @@
 # d3
 
 [![Go Test](https://github.com/Malcolmston/d3/actions/workflows/go-test.yml/badge.svg)](https://github.com/Malcolmston/d3/actions/workflows/go-test.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/scale.svg)](https://pkg.go.dev/github.com/malcolmston/d3/scale)
-[![Go Report Card](https://goreportcard.com/badge/github.com/malcolmston/d3)](https://goreportcard.com/report/github.com/malcolmston/d3)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/scale.svg)](https://pkg.go.dev/goported.com/d3/scale)
+[![Go Report Card](https://goreportcard.com/badge/goported.com/d3)](https://goreportcard.com/report/goported.com/d3)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/Malcolmston/d3)](go.mod)
 [![Release](https://img.shields.io/github/v/release/Malcolmston/d3?sort=semver)](https://github.com/Malcolmston/d3/releases)
 [![Last Commit](https://img.shields.io/github/last-commit/Malcolmston/d3)](https://github.com/Malcolmston/d3/commits)
@@ -40,12 +40,12 @@ Standard library only.
 ## Install
 
 ```sh
-go get github.com/malcolmston/d3/scale@v0.1.0
+go get goported.com/d3/scale@v0.2.0
 ```
 
 Requires **Go 1.24+** (the packages use generics throughout). Import the
 subpackage you need, such as `d3/scale`, `d3/array`, or `d3/shape` — there is
-no root Go package at `github.com/malcolmston/d3`. See the [API reference](https://go-malcolms-projects-18e573c3.vercel.app/lib/d3).
+no root Go package at `goported.com/d3`. See the [API reference](https://go-malcolms-projects-18e573c3.vercel.app/lib/d3).
 
 ## A line chart
 
@@ -59,9 +59,9 @@ package main
 import (
 	"fmt"
 
-	"github.com/malcolmston/d3/array"
-	"github.com/malcolmston/d3/scale"
-	"github.com/malcolmston/d3/shape"
+	"goported.com/d3/array"
+	"goported.com/d3/scale"
+	"goported.com/d3/shape"
 )
 
 type Point struct {
@@ -100,7 +100,7 @@ func main() {
 Handed to a renderer, the whole integration is one prop:
 
 ```go
-import "github.com/malcolmston/react"
+import "goported.com/react"
 
 react.H("svg", react.Props{"viewBox": "0 0 640 480"},
 	react.H("path", react.Props{

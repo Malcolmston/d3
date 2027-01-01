@@ -7,7 +7,7 @@
 // <path>. d3-path bridges the two, and so does this package. There is no DOM
 // here and none is needed: a [Path] accumulates commands into a string, and
 // that string is handed straight to a renderer. With
-// github.com/malcolmston/react that is the whole integration story —
+// goported.com/react that is the whole integration story —
 //
 //	react.H("path", react.Props{"d": p.String()})
 //

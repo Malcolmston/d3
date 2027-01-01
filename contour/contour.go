@@ -54,7 +54,7 @@ import (
 	"math"
 	"sort"
 
-	"github.com/malcolmston/d3/array"
+	"goported.com/d3/array"
 )
 
 // Point is a position in grid coordinates.

@@ -1,6 +1,6 @@
 # scalechromatic — Go port of d3-scale-chromatic: the color schemes and the continuous color ramps
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/scalechromatic.svg)](https://pkg.go.dev/github.com/malcolmston/d3/scalechromatic)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/scalechromatic.svg)](https://pkg.go.dev/goported.com/d3/scalechromatic)
 
 Package scalechromatic is a Go port of d3-scale-chromatic: the color schemes
 and the continuous color ramps that d3's sequential and diverging scales are
@@ -22,12 +22,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/scalechromatic"
+import "goported.com/d3/scalechromatic"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -130,7 +130,7 @@ true
 `SchemeAccent`, `SchemeBlues`, `SchemeBrBG`, `SchemeBuGn`, `SchemeBuPu`, `SchemeCategory10`, `SchemeDark2`, `SchemeGnBu`, `SchemeGreens`, `SchemeGreys`, `SchemeObservable10`, `SchemeOrRd`, `SchemeOranges`, `SchemePRGn`, `SchemePaired`, `SchemePastel1`, `SchemePastel2`, `SchemePiYG`, `SchemePuBu`, `SchemePuBuGn`, `SchemePuOr`, `SchemePuRd`, `SchemePurples`, `SchemeRdBu`, `SchemeRdGy`, `SchemeRdPu`, `SchemeRdYlBu`, `SchemeRdYlGn`, `SchemeReds`, `SchemeSet1`, `SchemeSet2`, `SchemeSet3`, `SchemeSpectral`, `SchemeTableau10`, `SchemeYlGn`, `SchemeYlGnBu`, `SchemeYlOrBr`, `SchemeYlOrRd`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/scalechromatic).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/scalechromatic).
 
 ## Deviations from upstream
 
@@ -139,6 +139,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

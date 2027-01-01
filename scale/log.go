@@ -3,8 +3,8 @@ package scale
 import (
 	"math"
 
-	"github.com/malcolmston/d3/array"
-	"github.com/malcolmston/d3/format"
+	"goported.com/d3/array"
+	"goported.com/d3/format"
 )
 
 // logTicks reproduces d3's log tick algorithm. The shape of the problem: on a

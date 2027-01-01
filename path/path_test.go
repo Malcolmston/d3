@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 // Path data is one of the few places in a graphics port where exact assertions

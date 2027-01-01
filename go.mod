@@ -1,3 +1,3 @@
-module github.com/malcolmston/d3
+module goported.com/d3
 
 go 1.24

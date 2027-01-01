@@ -3,7 +3,7 @@ package color_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/d3/color"
+	"goported.com/d3/color"
 )
 
 func ExampleParse() {

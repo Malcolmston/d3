@@ -5,23 +5,23 @@ data wrangling, the math, the geometry and the formatting — onto Go's runtime.
 It depends only on the standard library and compiles into whatever binary uses
 it.
 
-- `github.com/malcolmston/d3/array` — statistics, bisect, transforms, sets,
+- `goported.com/d3/array` — statistics, bisect, transforms, sets,
   bins, and the tick algorithm every scale depends on.
-- `github.com/malcolmston/d3/color` — sRGB, HSL, Lab, HCL, and CSS parsing.
-- `github.com/malcolmston/d3/interpolate` — numbers, strings, colors, basis
+- `goported.com/d3/color` — sRGB, HSL, Lab, HCL, and CSS parsing.
+- `goported.com/d3/interpolate` — numbers, strings, colors, basis
   splines, piecewise.
-- `github.com/malcolmston/d3/scale` — the scale families.
-- `github.com/malcolmston/d3/path` — the SVG path builder.
-- `github.com/malcolmston/d3/shape` — line, area, arc, pie, stack, symbols, and
+- `goported.com/d3/scale` — the scale families.
+- `goported.com/d3/path` — the SVG path builder.
+- `goported.com/d3/shape` — line, area, arc, pie, stack, symbols, and
   the curve family.
-- `github.com/malcolmston/d3/format` — d3's number-format specifier grammar.
-- `github.com/malcolmston/d3/timefmt` — time intervals plus strftime-style
+- `goported.com/d3/format` — d3's number-format specifier grammar.
+- `goported.com/d3/timefmt` — time intervals plus strftime-style
   parse and format.
-- `github.com/malcolmston/d3/hierarchy` — tree, cluster, treemap, partition,
+- `goported.com/d3/hierarchy` — tree, cluster, treemap, partition,
   pack.
-- `github.com/malcolmston/d3/ease` — the easing family.
-- `github.com/malcolmston/d3/random` — seeded distributions.
-- `github.com/malcolmston/d3/dsv` — CSV/TSV with object parsing and type
+- `goported.com/d3/ease` — the easing family.
+- `goported.com/d3/random` — seeded distributions.
+- `goported.com/d3/dsv` — CSV/TSV with object parsing and type
   inference.
 
 The thing it deliberately does *not* port is the browser. There is no DOM, so
@@ -245,9 +245,9 @@ package main
 import (
 	"fmt"
 
-	"github.com/malcolmston/d3/array"
-	"github.com/malcolmston/d3/scale"
-	"github.com/malcolmston/d3/shape"
+	"goported.com/d3/array"
+	"goported.com/d3/scale"
+	"goported.com/d3/shape"
 )
 
 type Point struct {
@@ -290,8 +290,8 @@ having at all.
 
 ```go
 import (
-	"github.com/malcolmston/d3/shape"
-	"github.com/malcolmston/react"
+	"goported.com/d3/shape"
+	"goported.com/react"
 )
 
 func Chart(series []Point) react.Node {

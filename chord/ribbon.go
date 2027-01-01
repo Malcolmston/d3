@@ -3,7 +3,7 @@ package chord
 import (
 	"math"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 // SubgroupAccessor computes one property of a chord end.
@@ -21,7 +21,7 @@ type ChordAccessor func(d ChordDatum) float64
 // ribbon toward the centre and makes the bundle read as a bundle), an arc
 // along the target group, and a second Bézier back. The path is centred on the
 // origin, so position it with a transform on a parent group, exactly as with
-// [github.com/malcolmston/d3/shape.Arc].
+// [goported.com/d3/shape.Arc].
 //
 //	ribbon := chord.NewRibbon().Radius(240).PadAngle(0.02)
 //	for _, c := range layout.Generate(matrix).Chords {

@@ -1,7 +1,7 @@
 package interpolate
 
 import (
-	"github.com/malcolmston/d3/color"
+	"goported.com/d3/color"
 )
 
 // Value returns an interpolator between two arbitrary values, choosing the

@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/shape"
+	"goported.com/d3/shape"
 )
 
 func value(v float64, _ int, _ []float64) float64 { return v }

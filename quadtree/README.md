@@ -1,6 +1,6 @@
 # quadtree — Go port of d3-quadtree — a two-dimensional recursive spatial subdivision
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/quadtree.svg)](https://pkg.go.dev/github.com/malcolmston/d3/quadtree)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/quadtree.svg)](https://pkg.go.dev/goported.com/d3/quadtree)
 
 Package quadtree is a Go port of d3-quadtree — a two-dimensional recursive
 spatial subdivision. It is the index that makes "which of these ten thousand
@@ -20,12 +20,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/quadtree"
+import "goported.com/d3/quadtree"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -79,7 +79,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/quadtree).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/quadtree).
 
 ## Deviations from upstream
 
@@ -88,6 +88,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

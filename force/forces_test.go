@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/random"
 )
 
 // TestManyBodyRepelsAndAttracts checks the sign of the force rather than its

@@ -3,8 +3,8 @@
 // donut arcs, stacked series and scatterplot symbols.
 //
 // Every generator's output is a string of SVG path data produced by
-// [github.com/malcolmston/d3/path], so rendering is a one-liner with
-// github.com/malcolmston/react:
+// [goported.com/d3/path], so rendering is a one-liner with
+// goported.com/react:
 //
 //	line := shape.NewLine[Point]().X(func(d Point, _ int, _ []Point) float64 { return xs(d.T) }).
 //		Y(func(d Point, _ int, _ []Point) float64 { return ys(d.V) })
@@ -51,7 +51,7 @@ package shape
 import (
 	"math"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 const (

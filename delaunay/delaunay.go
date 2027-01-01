@@ -20,7 +20,7 @@
 // # Rendering
 //
 // Every Render method returns a string of SVG path data built with
-// [github.com/malcolmston/d3/path], so the integration with a view layer is a
+// [goported.com/d3/path], so the integration with a view layer is a
 // single attribute, exactly as it is for d3/shape. The Cell and Polygon methods
 // return the same geometry as coordinates instead, for callers that want to
 // measure or hit-test rather than draw.
@@ -60,7 +60,7 @@ import (
 	"math"
 	"sort"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 // Point is a position in the plane.

@@ -1,6 +1,6 @@
 # path — Go port of d3-path: a serializer that speaks the CanvasRenderingContext2D drawing
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/path.svg)](https://pkg.go.dev/github.com/malcolmston/d3/path)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/path.svg)](https://pkg.go.dev/goported.com/d3/path)
 
 Package path is a Go port of d3-path: a serializer that speaks the
 CanvasRenderingContext2D drawing vocabulary (moveTo, lineTo, arc, …) but
@@ -10,7 +10,7 @@ It exists because d3's shape generators are written against the canvas API,
 yet the overwhelmingly common use is to feed the `d` attribute of an SVG
 <path>. d3-path bridges the two, and so does this package. There is no DOM
 here and none is needed: a `Path` accumulates commands into a string, and that
-string is handed straight to a renderer. With github.com/malcolmston/react
+string is handed straight to a renderer. With goported.com/react
 that is the whole integration story —
 
 ## Install
@@ -20,12 +20,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/path"
+import "goported.com/d3/path"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -58,7 +58,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/path).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/path).
 
 ## Deviations from upstream
 
@@ -67,6 +67,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

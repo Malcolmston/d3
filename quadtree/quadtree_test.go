@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/random"
 )
 
 // pt is the test datum. It carries an id so that two points at the same

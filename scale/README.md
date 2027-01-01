@@ -1,6 +1,6 @@
 # scale — Go port of d3-scale — the mappings that turn abstract data into visual variables
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/scale.svg)](https://pkg.go.dev/github.com/malcolmston/d3/scale)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/scale.svg)](https://pkg.go.dev/goported.com/d3/scale)
 
 Package scale is a Go port of d3-scale — the mappings that turn abstract
 data into visual variables. A scale is a function from a *domain* (the units
@@ -18,9 +18,9 @@ for _, d := range data {
 
 This package is the computational half of d3: it has no DOM, emits no SVG and
 imports nothing outside the standard library except its sibling packages
-`github.com/malcolmston/d3/array` (tick generation),
-`github.com/malcolmston/d3/color` and `github.com/malcolmston/d3/interpolate`.
-Pair it with a renderer such as github.com/malcolmston/react to actually draw
+`goported.com/d3/array` (tick generation),
+`goported.com/d3/color` and `goported.com/d3/interpolate`.
+Pair it with a renderer such as goported.com/react to actually draw
 something.
 
 ## Install
@@ -30,12 +30,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/scale"
+import "goported.com/d3/scale"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -376,7 +376,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/scale).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/scale).
 
 ## Deviations from upstream
 
@@ -385,6 +385,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

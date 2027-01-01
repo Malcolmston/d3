@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/shape"
+	"goported.com/d3/shape"
 )
 
 func newArea() *shape.Area[pt] { return shape.NewArea[pt]().X(xs).Y1(ys) }

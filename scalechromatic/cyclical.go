@@ -3,8 +3,8 @@ package scalechromatic
 import (
 	"math"
 
-	"github.com/malcolmston/d3/color"
-	"github.com/malcolmston/d3/interpolate"
+	"goported.com/d3/color"
+	"goported.com/d3/interpolate"
 )
 
 // The three cubehelix ramps are interpolations between two fixed endpoints, not

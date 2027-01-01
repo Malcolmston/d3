@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/shape"
+	"goported.com/d3/shape"
 )
 
 // Curves come in two flavors for testing. A few have output simple enough to

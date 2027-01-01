@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/shape"
+	"goported.com/d3/shape"
 )
 
 // TestArcValues pins the simple arcs whose geometry is exact: a quarter wedge,

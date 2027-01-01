@@ -3,8 +3,8 @@ package force
 import (
 	"math"
 
-	"github.com/malcolmston/d3/quadtree"
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/quadtree"
+	"goported.com/d3/random"
 )
 
 // Collide treats each node as a circle and pushes overlapping circles apart. It

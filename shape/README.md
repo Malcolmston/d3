@@ -1,14 +1,14 @@
 # shape — Go port of d3-shape: the generators that turn data into the SVG path strings a chart
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/shape.svg)](https://pkg.go.dev/github.com/malcolmston/d3/shape)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/shape.svg)](https://pkg.go.dev/goported.com/d3/shape)
 
 Package shape is a Go port of d3-shape: the generators that turn data into the
 SVG path strings a chart is actually made of — lines, areas, pie and donut
 arcs, stacked series and scatterplot symbols.
 
 Every generator's output is a string of SVG path data produced by
-`github.com/malcolmston/d3/path`, so rendering is a one-liner with
-github.com/malcolmston/react:
+`goported.com/d3/path`, so rendering is a one-liner with
+goported.com/react:
 
 ```go
 line := shape.NewLine[Point]().X(func(d Point, _ int, _ []Point) float64 { return xs(d.T) }).
@@ -23,12 +23,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/shape"
+import "goported.com/d3/shape"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -301,7 +301,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 `SymbolsFill`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/shape).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/shape).
 
 ## Deviations from upstream
 
@@ -310,6 +310,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

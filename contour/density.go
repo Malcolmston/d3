@@ -4,7 +4,7 @@ import (
 	"math"
 	"sort"
 
-	"github.com/malcolmston/d3/array"
+	"goported.com/d3/array"
 )
 
 // Accessor reads one value out of a datum, with the (datum, index, data)

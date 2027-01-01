@@ -3,8 +3,8 @@ package force
 import (
 	"math"
 
-	"github.com/malcolmston/d3/quadtree"
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/quadtree"
+	"goported.com/d3/random"
 )
 
 // ManyBody is the n-body force: every node attracts or repels every other. A

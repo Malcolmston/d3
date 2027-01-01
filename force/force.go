@@ -88,7 +88,7 @@ package force
 import (
 	"math"
 
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/random"
 )
 
 // Node is one particle: the caller's datum plus the state the simulation reads

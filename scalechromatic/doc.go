@@ -3,8 +3,8 @@
 // almost always given as their range.
 //
 //	import (
-//		"github.com/malcolmston/d3/scale"
-//		"github.com/malcolmston/d3/scalechromatic"
+//		"goported.com/d3/scale"
+//		"goported.com/d3/scalechromatic"
 //	)
 //
 //	heat := scale.NewSequential(scalechromatic.InterpolateViridis).SetDomain(0, max)

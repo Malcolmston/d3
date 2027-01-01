@@ -4,7 +4,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/malcolmston/d3/color"
+	"goported.com/d3/color"
 )
 
 // The registries exist for one reason: a scheme name is very often configuration

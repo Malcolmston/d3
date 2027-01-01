@@ -3,7 +3,7 @@ package force
 import (
 	"math"
 
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/random"
 )
 
 // Link is one edge of the graph: two nodes that a [LinkForce] pulls toward a

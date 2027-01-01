@@ -9,7 +9,7 @@
 
 package scalechromatic
 
-import "github.com/malcolmston/d3/color"
+import "goported.com/d3/color"
 
 var (
 	interpBrBG     = rgbBasis(SchemeBrBG.Largest())

@@ -3,8 +3,8 @@ package scale
 import (
 	"math"
 
-	"github.com/malcolmston/d3/array"
-	"github.com/malcolmston/d3/interpolate"
+	"goported.com/d3/array"
+	"goported.com/d3/interpolate"
 )
 
 // Interpolator builds the function that walks from a to b as t goes 0→1. It is

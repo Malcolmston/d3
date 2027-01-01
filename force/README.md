@@ -1,6 +1,6 @@
 # force — Go port of d3-force — a velocity Verlet particle simulation for laying out graphs
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/force.svg)](https://pkg.go.dev/github.com/malcolmston/d3/force)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/force.svg)](https://pkg.go.dev/goported.com/d3/force)
 
 Package force is a Go port of d3-force — a velocity Verlet particle
 simulation for laying out graphs and packing points, built on the sibling
@@ -18,12 +18,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/force"
+import "goported.com/d3/force"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -205,7 +205,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/force).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/force).
 
 ## Deviations from upstream
 
@@ -214,6 +214,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

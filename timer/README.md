@@ -1,6 +1,6 @@
 # timer — Go port of d3-timer — with one large, deliberate change of design
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/timer.svg)](https://pkg.go.dev/github.com/malcolmston/d3/timer)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/timer.svg)](https://pkg.go.dev/goported.com/d3/timer)
 
 Package timer is a Go port of d3-timer — with one large, deliberate change
 of design, described below before anything else, because it changes what the
@@ -20,12 +20,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/timer"
+import "goported.com/d3/timer"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -91,7 +91,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 `DefaultInterval`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/timer).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/timer).
 
 ## Deviations from upstream
 
@@ -100,6 +100,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

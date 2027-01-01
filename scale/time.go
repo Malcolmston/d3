@@ -4,7 +4,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/malcolmston/d3/timefmt"
+	"goported.com/d3/timefmt"
 )
 
 // Time is a continuous scale whose domain is calendar time. Underneath it is an
@@ -14,7 +14,7 @@ import (
 // milliseconds. Nobody wants an axis labelled every 8,640,000 ms.
 //
 // The interval ladder, the boundary arithmetic and the label formats all come
-// from [github.com/malcolmston/d3/timefmt], this port's d3-time and
+// from [goported.com/d3/timefmt], this port's d3-time and
 // d3-time-format; this type is only the adapter between it and the continuous
 // scale machinery.
 //

@@ -1,6 +1,6 @@
 package scalechromatic
 
-import "github.com/malcolmston/d3/color"
+import "goported.com/d3/color"
 
 // Family is a ColorBrewer scheme published at several class counts, indexed by
 // the class count itself.

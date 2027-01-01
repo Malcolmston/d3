@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/random"
 )
 
 // The tests in this file assert *properties*, never literal coordinates. Node

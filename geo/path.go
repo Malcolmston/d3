@@ -3,7 +3,7 @@ package geo
 import (
 	"math"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 // --- planar consumers --------------------------------------------------------

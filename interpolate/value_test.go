@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/color"
+	"goported.com/d3/color"
 )
 
 func TestValueNumbers(t *testing.T) {

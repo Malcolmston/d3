@@ -3,7 +3,7 @@ package force
 import (
 	"math"
 
-	"github.com/malcolmston/d3/random"
+	"goported.com/d3/random"
 )
 
 // Center keeps the layout's centre of mass at a point.

@@ -3,8 +3,8 @@ package scale
 import (
 	"math"
 
-	"github.com/malcolmston/d3/array"
-	"github.com/malcolmston/d3/format"
+	"goported.com/d3/array"
+	"goported.com/d3/format"
 )
 
 // tickFormatFor is d3-array's tickFormat: it compiles a d3 format specifier and,

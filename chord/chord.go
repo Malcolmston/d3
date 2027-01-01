@@ -28,9 +28,9 @@
 //		fmt.Println(ribbon.Generate(c))
 //	}
 //
-// Groups feed [github.com/malcolmston/d3/shape.Arc] directly — that is the
+// Groups feed [goported.com/d3/shape.Arc] directly — that is the
 // whole reason the layout returns angles rather than paths, exactly as
-// [github.com/malcolmston/d3/shape.Pie] does. The ribbons are this package's
+// [goported.com/d3/shape.Pie] does. The ribbons are this package's
 // own job, because their geometry (two arcs joined by two quadratic curves
 // through the centre) has no counterpart in d3/shape.
 //

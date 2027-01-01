@@ -3,7 +3,7 @@ package delaunay
 import (
 	"math"
 
-	"github.com/malcolmston/d3/path"
+	"goported.com/d3/path"
 )
 
 // Voronoi is the Voronoi diagram dual to a [Delaunay] triangulation, clipped to

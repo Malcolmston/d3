@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/malcolmston/d3/timefmt"
+	"goported.com/d3/timefmt"
 )
 
 func utc(y int, mo time.Month, d, h, mi, s int) time.Time {

@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/d3/color"
+	"goported.com/d3/color"
 )
 
 // colorInterps is the table of every color-space interpolator, used by the

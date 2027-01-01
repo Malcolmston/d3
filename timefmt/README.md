@@ -1,6 +1,6 @@
 # timefmt — Go port of d3-time and d3-time-format: calendar intervals
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/d3/timefmt.svg)](https://pkg.go.dev/github.com/malcolmston/d3/timefmt)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/d3/timefmt.svg)](https://pkg.go.dev/goported.com/d3/timefmt)
 
 Package timefmt is a Go port of d3-time and d3-time-format: calendar
 intervals, and strftime-style formatting and parsing of instants.
@@ -23,12 +23,12 @@ directory rather than its own GitHub repository, so it is **not fetchable with
 `go get`** yet. Use it through the committed `go.work`, or add a `replace`:
 
 ```
-require github.com/malcolmston/d3 v0.0.0
-replace github.com/malcolmston/d3 => ../path/to/go/d3
+require goported.com/d3 v0.0.0
+replace goported.com/d3 => ../path/to/go/d3
 ```
 
 ```go
-import "github.com/malcolmston/d3/timefmt"
+import "goported.com/d3/timefmt"
 ```
 
 Local version: `0.1.0` (see [`VERSION`](../VERSION)).
@@ -97,7 +97,7 @@ Local version: `0.1.0` (see [`VERSION`](../VERSION)).
 `Minute`, `Hour`, `Day`, `Month`, `Year`, `Sunday`, `Monday`, `Tuesday`, `Wednesday`, `Thursday`, `Friday`, `Saturday`, `Week`, `UTCMinute`, `UTCHour`, `UTCDay`, `UTCMonth`, `UTCYear`, `UTCSunday`, `UTCMonday`, `UTCTuesday`, `UTCWednesday`, `UTCThursday`, `UTCFriday`, `UTCSaturday`, `UTCWeek`, `EnUS`, `ErrParse`, `Millisecond`, `Second`, `UTCMillisecond`, `UTCSecond`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/d3/timefmt).
+[pkg.go.dev](https://pkg.go.dev/goported.com/d3/timefmt).
 
 ## Deviations from upstream
 
@@ -106,6 +106,6 @@ module-wide [`API-DEVIATIONS.md`](../API-DEVIATIONS.md).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/d3`](..).
+MIT, as part of [`goported.com/d3`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

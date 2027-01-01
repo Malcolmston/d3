@@ -7,7 +7,7 @@
 
 package scalechromatic
 
-import "github.com/malcolmston/d3/color"
+import "goported.com/d3/color"
 
 var schemeTable = map[string][]color.Color{
 	"category10":   SchemeCategory10,

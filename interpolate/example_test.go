@@ -3,8 +3,8 @@ package interpolate_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/d3/color"
-	"github.com/malcolmston/d3/interpolate"
+	"goported.com/d3/color"
+	"goported.com/d3/interpolate"
 )
 
 func ExampleNumber() {
